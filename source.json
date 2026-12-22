@@ -18,6 +18,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.0.7",
+          "buildVersion": "8",
+          "date": "2026-12-22",
+          "localizedDescription": "fixes the grey bar on the lock screen: you can now drag to any time in a spotify song, and it keeps working when the song changes.",
+          "downloadURL": "https://github.com/Spoots48/numb-source/releases/download/v1.0.7-8/numb.ipa",
+          "size": 102168932,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.6",
           "buildVersion": "7",
           "date": "2026-12-22",
