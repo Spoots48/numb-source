@@ -18,6 +18,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.0.6",
+          "buildVersion": "7",
+          "date": "2026-12-22",
+          "localizedDescription": "add songs to playlists fast: every song has an add button, and so does the player. smart shuffle picks have a + that puts them straight in the playlist you are playing. hold a song to take it out, and undo puts it back. you can drag to any time in a spotify song on the lock screen. the speaker button on the player works again.",
+          "downloadURL": "https://github.com/Spoots48/numb-source/releases/download/v1.0.6-7/numb.ipa",
+          "size": 102168851,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.5",
           "buildVersion": "6",
           "date": "2026-12-22",
