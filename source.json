@@ -1,0 +1,37 @@
+{
+  "name": "numb",
+  "identifier": "com.sweezybeatz.numb.source",
+  "subtitle": "a clay music player",
+  "iconURL": "https://raw.githubusercontent.com/Spoots48/numb-source/main/icon.png",
+  "website": "https://github.com/Spoots48/numb-source",
+  "tintColor": "6656DB",
+  "apps": [
+    {
+      "name": "numb",
+      "bundleIdentifier": "com.sweezybeatz.numb.ios",
+      "developerName": "Sweezy Beatz",
+      "subtitle": "have u ever felt numb?",
+      "localizedDescription": "A clay music player. Plays your untitled projects with live fx and blends, steers Spotify, and redresses itself for every era.",
+      "iconURL": "https://raw.githubusercontent.com/Spoots48/numb-source/main/icon.png",
+      "tintColor": "6656DB",
+      "category": "entertainment",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-22",
+          "localizedDescription": "The new opening with sound, the new icon, and all four eras.",
+          "downloadURL": "https://github.com/Spoots48/numb-source/releases/download/v1.0-1/numb.ipa",
+          "size": 28674084,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
