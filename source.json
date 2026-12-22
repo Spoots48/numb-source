@@ -18,6 +18,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.0.3",
+          "buildVersion": "4",
+          "date": "2026-12-22",
+          "localizedDescription": "switching between spotify and untitled songs works properly: numb gives the speaker back to spotify, and only says a song is playing once it really is. swipe down anywhere on the now playing screen to close it. new bosnia animations",
+          "downloadURL": "https://github.com/Spoots48/numb-source/releases/download/v1.0.3-4/numb.ipa",
+          "size": 75973038,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.2",
           "buildVersion": "3",
           "date": "2026-12-22",
