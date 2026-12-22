@@ -18,6 +18,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.0.2",
+          "buildVersion": "3",
+          "date": "2026-12-22",
+          "localizedDescription": "Spotify now plays on your phone even when numb is open on your Mac. No more pops when you play, pause, skip or go back.",
+          "downloadURL": "https://github.com/Spoots48/numb-source/releases/download/v1.0.2-3/numb.ipa",
+          "size": 56565178,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.1",
           "buildVersion": "2",
           "date": "2026-12-22",
