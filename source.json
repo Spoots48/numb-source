@@ -18,6 +18,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.0.4",
+          "buildVersion": "5",
+          "date": "2026-12-22",
+          "localizedDescription": "numb plays spotify by itself now, without the spotify app: tap \"say yes on spotify\" on the home page once (needs premium). smart shuffle: tap shuffle twice and songs that fit get mixed in. new ego animations",
+          "downloadURL": "https://github.com/Spoots48/numb-source/releases/download/v1.0.4-5/numb.ipa",
+          "size": 87834982,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.3",
           "buildVersion": "4",
           "date": "2026-12-22",
